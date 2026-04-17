@@ -1,0 +1,332 @@
+<script>
+  atOptions = {
+    'key' : '73f708f64800b2c214c2de32c82f1aa0',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/73f708f64800b2c214c2de32c82f1aa0/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlock Your Christmas Gift</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b2e13; /* Dark Green Christmas Theme */
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            color: white;
+        }
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #155724;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.2);
+        }
+        h1 { 
+            color: #ffd700; 
+            margin-bottom: 10px; 
+            font-size: 28px;
+        }
+
+        /* Bada Animated Gift Box */
+        .big-gift {
+            font-size: 90px; /* Bada Size */
+            margin: 10px auto 25px auto;
+            display: inline-block;
+            animation: floatAndPulse 2s infinite ease-in-out;
+            filter: drop-shadow(0px 0px 15px rgba(255, 215, 0, 0.6)); /* Golden Glow */
+        }
+
+        /* Gift Animation (Upar-Niche aur Bada-Chhota hona) */
+        @keyframes floatAndPulse {
+            0%, 100% { 
+                transform: translateY(0) scale(1) rotate(0deg); 
+                filter: drop-shadow(0px 0px 10px rgba(255, 215, 0, 0.5));
+            }
+            50% { 
+                transform: translateY(-15px) scale(1.1) rotate(5deg); 
+                filter: drop-shadow(0px 0px 25px rgba(255, 215, 0, 1));
+            }
+        }
+        
+        /* Scratch Card Design - Ab Gift ke niche */
+        .scratch-wrapper {
+            position: relative;
+            width: 300px;
+            height: 160px;
+            margin: 0 auto 20px auto;
+            user-select: none;
+            border-radius: 15px;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.6);
+            overflow: hidden;
+            background: #fff;
+        }
+        .scratch-reward {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: #fff;
+            color: #d32f2f;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+            z-index: 1;
+        }
+        .scratch-reward span {
+            font-size: 18px;
+            color: #333;
+            margin-top: 5px;
+        }
+        #scratchPad {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: 2;
+            cursor: crosshair;
+            touch-action: none;
+        }
+
+        /* Lock Overlay */
+        .lock-overlay {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 3;
+            font-size: 18px;
+            font-weight: bold;
+            backdrop-filter: blur(3px);
+            transition: 0.5s;
+        }
+        .lock-overlay span {
+            font-size: 40px;
+            margin-bottom: 5px;
+        }
+
+        /* Progress Bar & Buttons */
+        .progress-container {
+            width: 100%;
+            background-color: #ddd;
+            border-radius: 20px;
+            margin: 20px 0;
+            overflow: hidden;
+            box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+        }
+        .progress-bar {
+            height: 30px;
+            width: 0%;
+            background-color: #4caf50;
+            text-align: center;
+            line-height: 30px;
+            color: white;
+            font-weight: bold;
+            transition: width 0.5s;
+        }
+        button {
+            background-color: #25d366; 
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 90%;
+            margin-top: 10px;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        button:hover { background-color: #128c7e; }
+        .reset-btn {
+            background-color: #6c757d;
+            font-size: 14px;
+            width: auto;
+            padding: 10px 15px;
+            margin-top: 20px;
+        }
+
+        #successMsg {
+            display: none;
+            color: #ffd700;
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 20px;
+            animation: popIn 0.8s ease-out;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎁 Unlock Secret Gift 🎁</h1>
+        
+        <!-- Bada Animated Gift Yahan Add Kiya Hai -->
+        <div class="big-gift" id="animatedGift">🎁</div>
+        
+        <!-- Scratch Card Area -->
+        <div class="scratch-wrapper">
+            <!-- Reward Inside -->
+            <div class="scratch-reward">
+                🎉 ₹500 🎉
+                <span>Cash Reward!</span>
+            </div>
+            
+            <!-- Silver Coating Canvas -->
+            <canvas id="scratchPad"></canvas>
+
+            <!-- Lock Display (Jab tak 5 share na ho) -->
+            <div id="lockOverlay" class="lock-overlay">
+                <span>🔒</span>
+                Locked! Share to Unlock
+            </div>
+        </div>
+        
+        <!-- TASK SECTION -->
+        <div id="taskSection">
+            <p>Apna secret Scratch Card unlock karne ke liye isse <strong>5 dosto</strong> ke sath WhatsApp par share karein!</p>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">0%</div>
+            </div>
+            <p id="statusText">0/5 Shares Completed</p>
+
+            <button onclick="shareAndCount()">Share on WhatsApp</button>
+        </div>
+
+        <!-- SUCCESS MESSAGE (5 share ke baad) -->
+        <div id="successMsg">
+            🎅 Merry Christmas! 🎄<br>
+            Aapka card unlock ho gaya hai, ab isse Scratch karein!
+            <br>
+            <button class="reset-btn" onclick="resetProgress()">Wapas Start Karein</button>
+        </div>
+    </div>
+
+    <script>
+        let shareCount = localStorage.getItem('christmasShareCount') ? parseInt(localStorage.getItem('christmasShareCount')) : 0;
+        const totalSharesNeeded = 5;
+
+        window.onload = function() {
+            initScratchCard(); 
+            updateUI();        
+        };
+
+        function shareAndCount() {
+            if (shareCount < totalSharesNeeded) {
+                shareCount++;
+                localStorage.setItem('christmasShareCount', shareCount);
+                updateUI();
+
+                let message = "🎅 Dekho mujhe ₹500 ka Christmas Scratch Card mila hai! Tum bhi is link par click karke apna gift unlock karo: " + window.location.href;
+                let whatsappUrl = "https://api.whatsapp.com/send?text=" + encodeURIComponent(message);
+                window.open(whatsappUrl, '_blank'); 
+            }
+        }
+
+        function updateUI() {
+            if (shareCount >= totalSharesNeeded) {
+                document.getElementById('taskSection').style.display = 'none'; 
+                document.getElementById('successMsg').style.display = 'block'; 
+                document.getElementById('lockOverlay').style.display = 'none'; 
+                
+                // Jab unlock ho jaye tab Gift open wala emoji (🎊) lag jaye (Optional)
+                document.getElementById('animatedGift').innerText = "🎊"; 
+            } else {
+                let percentage = (shareCount / totalSharesNeeded) * 100;
+                document.getElementById('progressBar').style.width = percentage + '%';
+                document.getElementById('progressBar').innerText = percentage + '%';
+                document.getElementById('statusText').innerText = shareCount + '/' + totalSharesNeeded + ' Shares Completed';
+                
+                document.getElementById('taskSection').style.display = 'block'; 
+                document.getElementById('successMsg').style.display = 'none'; 
+                document.getElementById('lockOverlay').style.display = 'flex'; 
+                document.getElementById('animatedGift').innerText = "🎁"; 
+            }
+        }
+
+        function resetProgress() {
+            shareCount = 0;
+            localStorage.setItem('christmasShareCount', 0);
+            updateUI();
+            initScratchCard(); 
+        }
+
+        /* --- SCRATCH CARD LOGIC --- */
+        function initScratchCard() {
+            const canvas = document.getElementById('scratchPad');
+            const ctx = canvas.getContext('2d');
+            
+            canvas.width = 300;
+            canvas.height = 160;
+            
+            ctx.fillStyle = '#a0a0a0'; 
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 24px Arial';
+            ctx.textAlign = 'center';
+            ctx.fillText('Scratch Here', canvas.width / 2, canvas.height / 2 + 8);
+            
+            let isDrawing = false;
+
+            function scratch(e) {
+                if (!isDrawing) return;
+                e.preventDefault();
+                
+                const rect = canvas.getBoundingClientRect();
+                let clientX = e.clientX || (e.touches && e.touches[0].clientX);
+                let clientY = e.clientY || (e.touches && e.touches[0].clientY);
+                
+                let x = clientX - rect.left;
+                let y = clientY - rect.top;
+
+                ctx.globalCompositeOperation = 'destination-out';
+                ctx.beginPath();
+                ctx.arc(x, y, 22, 0, Math.PI * 2); 
+                ctx.fill();
+            }
+
+            canvas.addEventListener('mousedown', () => isDrawing = true);
+            canvas.addEventListener('mouseup', () => isDrawing = false);
+            canvas.addEventListener('mousemove', scratch);
+
+            canvas.addEventListener('touchstart', (e) => { isDrawing = true; scratch(e); }, {passive: false});
+            canvas.addEventListener('touchend', () => isDrawing = false);
+            canvas.addEventListener('touchmove', scratch, {passive: false});
+        }
+    </script>
+
+</body>
+</html>
+<script>
+  atOptions = {
+    'key' : '73f708f64800b2c214c2de32c82f1aa0',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/73f708f64800b2c214c2de32c82f1aa0/invoke.js"></script>
